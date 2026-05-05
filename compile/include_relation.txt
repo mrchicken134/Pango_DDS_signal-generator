@@ -1,0 +1,7 @@
+
+
+
+
+D:/BaiduNetdiskDownload/DDS/ipcore/wave/rtl/ipml_spram_v1_5_wave.v|D:/BaiduNetdiskDownload/DDS/ipcore/wave/rtl/wave_init_param.v|
+
+

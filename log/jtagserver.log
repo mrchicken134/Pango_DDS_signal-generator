@@ -1,0 +1,2351 @@
+[Info] [2024-1-8 17:09:00] /***************************Start jtagserver***************************/
+[Info] [2024-1-8 17:09:00] Path: D:/software/pango2022.1/PDS_2022.1/bin
+[Info] [2024-1-8 17:09:00] Version: 99559
+[Debug] [2024-1-8 17:09:00] Add a new user_thread, socket descriptor is 992 user_thread id is 0000000000002F24
+[Debug] [2024-1-8 17:09:00] After adding, map size is : 1
+[Debug] [2024-1-8 17:09:00] Add a new user_thread, socket descriptor is 1000 user_thread id is 0000000000002F24
+[Debug] [2024-1-8 17:09:00] After adding, map size is : 2
+[Debug] [2024-1-8 17:09:00] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-1-8 17:09:00] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-1-8 17:09:00] IP address of connecting client is : ::ffff:127.0.0.1Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:09:00] _total_bytes_size : 146
+[Debug] [2024-1-8 17:09:00] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:09:00] _total_bytes_size : 96
+[Debug] [2024-1-8 17:09:00] cmd id :40011cmd name : get_cable_paras
+[Debug] [2024-1-8 17:09:01] cmd operation get_cable_paras releases locker
+[Debug] [2024-1-8 17:09:01] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:09:01] _total_bytes_size : 101
+[Debug] [2024-1-8 17:09:01] cmd id :20001cmd name : Open config cable
+[Debug] [2024-1-8 17:09:01] the idcode from the scanning is: 0x10521899
+[Debug] [2024-1-8 17:09:01] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:01] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:01] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:01] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:02] cmd operation Open config cable releases locker
+[Debug] [2024-1-8 17:09:05] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:09:05] _total_bytes_size : 25e
+[Debug] [2024-1-8 17:09:05] cmd id :4e22cmd name : Program
+[Debug] [2024-1-8 17:09:05] the idcode from the scanning is: 0x10521899
+[Debug] [2024-1-8 17:09:05] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:05] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:05] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:05] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:05] begin to read back config registerregAddr is 4
+[Debug] [2024-1-8 17:09:05] progress bar is 6
+[Debug] [2024-1-8 17:09:05] progress bar is 10
+[Debug] [2024-1-8 17:09:05] progress bar is 15
+[Debug] [2024-1-8 17:09:05] progress bar is 20
+[Debug] [2024-1-8 17:09:05] progress bar is 25
+[Debug] [2024-1-8 17:09:05] progress bar is 30
+[Debug] [2024-1-8 17:09:05] progress bar is 35
+[Debug] [2024-1-8 17:09:05] progress bar is 40
+[Debug] [2024-1-8 17:09:06] progress bar is 45
+[Debug] [2024-1-8 17:09:06] progress bar is 50
+[Debug] [2024-1-8 17:09:06] progress bar is 55
+[Debug] [2024-1-8 17:09:06] progress bar is 60
+[Debug] [2024-1-8 17:09:06] progress bar is 65
+[Debug] [2024-1-8 17:09:06] progress bar is 70
+[Debug] [2024-1-8 17:09:06] progress bar is 75
+[Debug] [2024-1-8 17:09:06] progress bar is 80
+[Debug] [2024-1-8 17:09:06] progress bar is 85
+[Debug] [2024-1-8 17:09:06] progress bar is 90
+[Debug] [2024-1-8 17:09:06] progress bar is 95
+[Debug] [2024-1-8 17:09:06] progress bar is 100
+[Debug] [2024-1-8 17:09:06] the value in the status register is :1047712
+[Debug] [2024-1-8 17:09:07] cmd operation Program releases locker
+[Debug] [2024-1-8 17:09:12] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:09:12] _total_bytes_size : 606
+[Debug] [2024-1-8 17:09:12] cmd id :20002cmd name : Program
+[Debug] [2024-1-8 17:09:12] the idcode from the scanning is: 0x10521899
+[Debug] [2024-1-8 17:09:12] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:12] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:12] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:12] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:12] begin to read back config registerregAddr is 4
+[Debug] [2024-1-8 17:09:12] progress bar is 6
+[Debug] [2024-1-8 17:09:12] progress bar is 10
+[Debug] [2024-1-8 17:09:12] progress bar is 15
+[Debug] [2024-1-8 17:09:13] progress bar is 20
+[Debug] [2024-1-8 17:09:13] progress bar is 25
+[Debug] [2024-1-8 17:09:13] progress bar is 30
+[Debug] [2024-1-8 17:09:13] progress bar is 35
+[Debug] [2024-1-8 17:09:13] progress bar is 40
+[Debug] [2024-1-8 17:09:13] progress bar is 45
+[Debug] [2024-1-8 17:09:13] progress bar is 50
+[Debug] [2024-1-8 17:09:13] progress bar is 55
+[Debug] [2024-1-8 17:09:13] progress bar is 60
+[Debug] [2024-1-8 17:09:13] progress bar is 65
+[Debug] [2024-1-8 17:09:13] progress bar is 70
+[Debug] [2024-1-8 17:09:14] progress bar is 75
+[Debug] [2024-1-8 17:09:14] progress bar is 80
+[Debug] [2024-1-8 17:09:14] progress bar is 85
+[Debug] [2024-1-8 17:09:14] progress bar is 90
+[Debug] [2024-1-8 17:09:14] progress bar is 95
+[Debug] [2024-1-8 17:09:14] progress bar is 100
+[Debug] [2024-1-8 17:09:14] the value in the status register is :1047712
+[Debug] [2024-1-8 17:09:14] cmd operation Program releases locker
+[Info] [2024-1-8 17:09:56] /***************************Start jtagserver***************************/
+[Info] [2024-1-8 17:09:56] Path: D:/software/pango2022.1/PDS_2022.1/bin
+[Info] [2024-1-8 17:09:56] Version: 99559
+[Debug] [2024-1-8 17:09:56] Add a new user_thread, socket descriptor is 984 user_thread id is 0000000000002464
+[Debug] [2024-1-8 17:09:56] After adding, map size is : 1
+[Debug] [2024-1-8 17:09:56] Add a new user_thread, socket descriptor is 1192 user_thread id is 0000000000002464
+[Debug] [2024-1-8 17:09:56] After adding, map size is : 2
+[Debug] [2024-1-8 17:09:56] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-1-8 17:09:56] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-1-8 17:09:56] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:09:56] _total_bytes_size : 146
+[Debug] [2024-1-8 17:09:56] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:09:56] _total_bytes_size : 96
+[Debug] [2024-1-8 17:09:56] cmd id :40011cmd name : get_cable_paras
+[Debug] [2024-1-8 17:09:57] cmd operation get_cable_paras releases locker
+[Debug] [2024-1-8 17:09:57] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:09:57] _total_bytes_size : 101
+[Debug] [2024-1-8 17:09:57] cmd id :20001cmd name : Open config cable
+[Debug] [2024-1-8 17:09:57] the idcode from the scanning is: 0x10521899
+[Debug] [2024-1-8 17:09:57] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:57] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:57] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:57] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:09:57] cmd operation Open config cable releases locker
+[Debug] [2024-1-8 17:10:00] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:10:00] _total_bytes_size : 25e
+[Debug] [2024-1-8 17:10:00] cmd id :4e22cmd name : Program
+[Debug] [2024-1-8 17:10:12] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:10:12] _total_bytes_size : 5c
+[Debug] [2024-1-8 17:10:12] cmd id :9c46cmd name : Abort Process
+[Info] [2024-1-8 17:14:24] /***************************Start jtagserver***************************/
+[Info] [2024-1-8 17:14:24] Path: D:/software/pango2022.1/PDS_2022.1/bin
+[Info] [2024-1-8 17:14:24] Version: 99559
+[Debug] [2024-1-8 17:14:24] Add a new user_thread, socket descriptor is 988 user_thread id is 0000000000002F6C
+[Debug] [2024-1-8 17:14:24] After adding, map size is : 1
+[Debug] [2024-1-8 17:14:24] Add a new user_thread, socket descriptor is 1164 user_thread id is 0000000000002F6C
+[Debug] [2024-1-8 17:14:24] After adding, map size is : 2
+[Debug] [2024-1-8 17:14:24] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-1-8 17:14:24] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-1-8 17:14:24] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:14:24] _total_bytes_size : 146
+[Debug] [2024-1-8 17:14:24] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:14:24] _total_bytes_size : 96
+[Debug] [2024-1-8 17:14:24] cmd id :40011cmd name : get_cable_paras
+[Debug] [2024-1-8 17:14:25] cmd operation get_cable_paras releases locker
+[Debug] [2024-1-8 17:14:25] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:14:25] _total_bytes_size : 101
+[Debug] [2024-1-8 17:14:25] cmd id :20001cmd name : Open config cable
+[Debug] [2024-1-8 17:14:25] the idcode from the scanning is: 0x10521899
+[Debug] [2024-1-8 17:14:25] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:14:25] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:14:25] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:14:25] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:14:26] cmd operation Open config cable releases locker
+[Debug] [2024-1-8 17:14:29] Remove the header data from the client, index : 0
+[Debug] [2024-1-8 17:14:29] _total_bytes_size : 25e
+[Debug] [2024-1-8 17:14:29] cmd id :4e22cmd name : Program
+[Debug] [2024-1-8 17:14:30] the idcode from the scanning is: 0x10521899
+[Debug] [2024-1-8 17:14:30] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:14:30] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:14:30] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:14:30] the idcode from the scanning is: 0x0
+[Debug] [2024-1-8 17:14:30] begin to read back config registerregAddr is 4
+[Debug] [2024-1-8 17:14:30] progress bar is 6
+[Debug] [2024-1-8 17:14:30] progress bar is 10
+[Debug] [2024-1-8 17:14:30] progress bar is 15
+[Debug] [2024-1-8 17:14:30] progress bar is 20
+[Debug] [2024-1-8 17:14:30] progress bar is 25
+[Debug] [2024-1-8 17:14:30] progress bar is 30
+[Debug] [2024-1-8 17:14:30] progress bar is 35
+[Debug] [2024-1-8 17:14:30] progress bar is 40
+[Debug] [2024-1-8 17:14:30] progress bar is 45
+[Debug] [2024-1-8 17:14:30] progress bar is 50
+[Debug] [2024-1-8 17:14:30] progress bar is 55
+[Debug] [2024-1-8 17:14:31] progress bar is 60
+[Debug] [2024-1-8 17:14:31] progress bar is 65
+[Debug] [2024-1-8 17:14:31] progress bar is 70
+[Debug] [2024-1-8 17:14:31] progress bar is 75
+[Debug] [2024-1-8 17:14:31] progress bar is 80
+[Debug] [2024-1-8 17:14:31] progress bar is 85
+[Debug] [2024-1-8 17:14:31] progress bar is 90
+[Debug] [2024-1-8 17:14:31] progress bar is 95
+[Debug] [2024-1-8 17:14:31] progress bar is 100
+[Debug] [2024-1-8 17:14:31] the value in the status register is :2096288
+[Debug] [2024-1-8 17:14:31] cmd operation Program releases locker
+[Info] [2024-10-19 21:43:30] /***************************Start jtagserver***************************/
+[Info] [2024-10-19 21:43:30] Path: D:/PanGo/PDS_2022.2-SP1-Lite/bin
+[Info] [2024-10-19 21:43:30] Version: 132640
+[Debug] [2024-10-19 21:43:31] Add a new user_thread, socket descriptor is 884 user_thread id is 0000000000006930
+[Debug] [2024-10-19 21:43:31] After adding, map size is : 1
+[Debug] [2024-10-19 21:43:31] Add a new user_thread, socket descriptor is 1308 user_thread id is 0000000000006930
+[Debug] [2024-10-19 21:43:31] After adding, map size is : 2
+[Debug] [2024-10-19 21:43:31] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:43:31] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:43:31] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:43:31] _total_bytes_size : 166
+[Debug] [2024-10-19 21:43:31] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:43:31] _total_bytes_size : 96
+[Debug] [2024-10-19 21:43:31] cmd id :40010cmd name : get_cable_paras
+[Debug] [2024-10-19 21:43:33] cmd operation get_cable_paras releases locker
+[Debug] [2024-10-19 21:43:33] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:43:33] _total_bytes_size : 101
+[Debug] [2024-10-19 21:43:33] cmd id :20001cmd name : Open config cable
+[Debug] [2024-10-19 21:43:33] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:43:33] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:33] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:33] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:33] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:33] cmd operation Open config cable releases locker
+[Debug] [2024-10-19 21:43:37] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:43:37] _total_bytes_size : 20e
+[Debug] [2024-10-19 21:43:37] cmd id :4e22cmd name : Program
+[Debug] [2024-10-19 21:43:37] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:43:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:37] begin to read back config registerregAddr is 4
+[Debug] [2024-10-19 21:43:37] progress bar is 6
+[Debug] [2024-10-19 21:43:38] progress bar is 10
+[Debug] [2024-10-19 21:43:38] progress bar is 15
+[Debug] [2024-10-19 21:43:38] progress bar is 20
+[Debug] [2024-10-19 21:43:38] progress bar is 25
+[Debug] [2024-10-19 21:43:38] progress bar is 30
+[Debug] [2024-10-19 21:43:38] progress bar is 35
+[Debug] [2024-10-19 21:43:38] progress bar is 40
+[Debug] [2024-10-19 21:43:38] progress bar is 45
+[Debug] [2024-10-19 21:43:38] progress bar is 50
+[Debug] [2024-10-19 21:43:38] progress bar is 55
+[Debug] [2024-10-19 21:43:38] progress bar is 60
+[Debug] [2024-10-19 21:43:38] progress bar is 65
+[Debug] [2024-10-19 21:43:39] progress bar is 70
+[Debug] [2024-10-19 21:43:39] progress bar is 75
+[Debug] [2024-10-19 21:43:39] progress bar is 80
+[Debug] [2024-10-19 21:43:39] progress bar is 85
+[Debug] [2024-10-19 21:43:39] progress bar is 90
+[Debug] [2024-10-19 21:43:39] progress bar is 95
+[Debug] [2024-10-19 21:43:39] progress bar is 100
+[Debug] [2024-10-19 21:43:39] the value in the status register is :2096288
+[Debug] [2024-10-19 21:43:39] cmd operation Program releases locker
+[Debug] [2024-10-19 21:43:45] Add a new user_thread, socket descriptor is 1740 user_thread id is 0000000000006930
+[Debug] [2024-10-19 21:43:45] After adding, map size is : 3
+[Debug] [2024-10-19 21:43:45] Add a new user_thread, socket descriptor is 1752 user_thread id is 0000000000006930
+[Debug] [2024-10-19 21:43:45] After adding, map size is : 4
+[Debug] [2024-10-19 21:43:45] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:43:45] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:43:45] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:43:45] _total_bytes_size : 166
+[Debug] [2024-10-19 21:43:45] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:43:45] _total_bytes_size : 96
+[Debug] [2024-10-19 21:43:45] cmd id :40010cmd name : get_cable_paras
+[Debug] [2024-10-19 21:43:47] cmd operation get_cable_paras releases locker
+[Debug] [2024-10-19 21:43:47] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:43:47] _total_bytes_size : 90
+[Debug] [2024-10-19 21:43:47] cmd id :10001cmd name : open_cable
+[Debug] [2024-10-19 21:43:47] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:43:47] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:47] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:47] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:47] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:43:47] Debug core 0 version id is 0x800f8018
+[Warn] [2024-10-19 21:43:47] Version id of degug core 0 is invalid : 0x800f8018
+[Warn] [2024-10-19 21:43:47] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:43:47] Version id of degug core 0 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 1 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 2 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 3 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 4 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 5 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 6 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 7 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 8 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 9 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 10 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 11 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 12 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 13 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 14 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:43:47] Version id of degug core 15 is invalid : 0xffffffff
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:43:47] Version id of degug core 0 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:43:47] Version id of degug core 0 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:43:47] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:43:47] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:43:47] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:43:47] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:43:47] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:43:47] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:43:47] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:43:47] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:43:47] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:43:47] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:43:47] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:43:47] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:43:48] cmd operation open_cable releases locker
+[Debug] [2024-10-19 21:43:57] Add a new user_thread, socket descriptor is 708 user_thread id is 0000000000006930
+[Debug] [2024-10-19 21:43:57] After adding, map size is : 5
+[Debug] [2024-10-19 21:43:57] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:43:57] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:43:57] _total_bytes_size : 7ee
+[Debug] [2024-10-19 21:43:57] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:43:57] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:43:57] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:57] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:57] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:57] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:43:57] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:43:57] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:43:57] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:43:57] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:43:57] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:43:57] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:43:57] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:43:57] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:43:57] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:43:57] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:43:57] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:43:57] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:43:57] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:43:57] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:43:57] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:43:57] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:43:57] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:43:57] Storage qualification is disable
+[Debug] [2024-10-19 21:43:57] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:43:57] samples buffer is full.
+[Debug] [2024-10-19 21:44:00] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:00] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:00] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:01] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:01] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:01] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:01] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:01] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:01] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:01] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:01] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:01] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:01] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:01] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:01] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:01] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:01] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:01] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:01] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:01] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:01] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:01] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:01] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:01] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:01] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:01] Storage qualification is disable
+[Debug] [2024-10-19 21:44:01] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:01] samples buffer is full.
+[Debug] [2024-10-19 21:44:03] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:03] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:03] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:03] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:03] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:03] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:03] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:03] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:03] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:03] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:03] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:03] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:03] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:03] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:03] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:03] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:03] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:03] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:03] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:03] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:03] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:03] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:03] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:03] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:03] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:03] Storage qualification is disable
+[Debug] [2024-10-19 21:44:03] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:03] samples buffer is full.
+[Debug] [2024-10-19 21:44:07] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:07] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:07] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:07] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:07] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:07] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:07] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:07] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:07] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:07] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:07] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:07] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:07] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:07] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:07] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:07] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:07] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:07] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:07] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:07] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:07] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:07] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:07] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:07] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:07] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:07] Storage qualification is disable
+[Debug] [2024-10-19 21:44:07] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:07] samples buffer is full.
+[Debug] [2024-10-19 21:44:09] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:09] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:09] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:09] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:09] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:09] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:09] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:09] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:09] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:09] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:09] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:09] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:09] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:09] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:09] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:09] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:09] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:09] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:09] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:09] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:09] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:09] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:09] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:09] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:09] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:09] Storage qualification is disable
+[Debug] [2024-10-19 21:44:09] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:09] samples buffer is full.
+[Debug] [2024-10-19 21:44:10] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:10] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:10] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:11] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:11] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:11] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:11] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:11] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:11] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:11] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:11] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:11] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:11] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:11] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:11] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:11] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:11] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:11] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:11] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:11] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:11] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:11] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:11] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:11] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:11] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:11] Storage qualification is disable
+[Debug] [2024-10-19 21:44:11] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:11] samples buffer is full.
+[Debug] [2024-10-19 21:44:23] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:23] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:23] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:24] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:24] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:24] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:24] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:24] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:24] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:24] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:24] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:24] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:24] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:24] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:24] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:24] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:24] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:24] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:24] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:24] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:24] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:24] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:24] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:24] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:24] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:24] Storage qualification is disable
+[Debug] [2024-10-19 21:44:24] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:24] samples buffer is full.
+[Debug] [2024-10-19 21:44:28] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:28] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:28] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:29] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:29] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:29] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:29] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:29] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:29] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:29] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:29] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:29] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:29] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:29] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:29] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:29] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:29] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:29] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:29] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:29] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:29] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:29] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:29] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:29] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:29] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:29] Storage qualification is disable
+[Debug] [2024-10-19 21:44:29] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:29] samples buffer is full.
+[Debug] [2024-10-19 21:44:38] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:38] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:38] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:38] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:38] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:38] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:38] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:38] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:38] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:38] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:38] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:38] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:38] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:38] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:38] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:38] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:38] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:38] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:38] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:38] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:38] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:38] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:38] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:38] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:38] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:38] Storage qualification is disable
+[Debug] [2024-10-19 21:44:38] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:38] samples buffer is full.
+[Debug] [2024-10-19 21:44:43] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:43] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:43] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:43] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:43] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:43] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:43] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:43] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:43] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:43] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:43] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:43] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:43] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:43] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:43] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:43] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:43] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:43] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:43] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:43] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:43] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:43] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:43] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:43] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:43] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:43] Storage qualification is disable
+[Debug] [2024-10-19 21:44:43] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:43] samples buffer is full.
+[Debug] [2024-10-19 21:44:46] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:46] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:46] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:46] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:46] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:46] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:46] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:46] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:46] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:46] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:46] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:46] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:46] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:46] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:46] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:46] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:46] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:46] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:46] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:46] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:46] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:46] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:46] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:46] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:46] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:46] Storage qualification is disable
+[Debug] [2024-10-19 21:44:46] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:46] samples buffer is full.
+[Debug] [2024-10-19 21:44:48] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:48] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:48] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:49] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:49] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:49] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:49] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:49] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:49] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:49] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:49] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:49] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:49] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:49] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:49] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:49] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:49] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:49] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:49] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:49] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:49] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:49] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:49] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:49] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:49] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:49] Storage qualification is disable
+[Debug] [2024-10-19 21:44:49] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:49] samples buffer is full.
+[Debug] [2024-10-19 21:44:51] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:51] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:51] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:51] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:51] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:51] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:51] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:51] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:51] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:51] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:51] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:51] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:51] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:51] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:51] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:51] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:51] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:51] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:51] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:51] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:51] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:51] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:51] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:51] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:51] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:51] Storage qualification is disable
+[Debug] [2024-10-19 21:44:51] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:51] samples buffer is full.
+[Debug] [2024-10-19 21:44:54] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:54] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:54] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:54] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:54] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:54] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:54] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:54] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:54] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:54] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:54] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:54] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:54] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:54] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:54] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:54] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:54] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:54] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:54] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:54] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:54] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:54] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:54] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:54] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:54] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:54] Storage qualification is disable
+[Debug] [2024-10-19 21:44:54] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:54] samples buffer is full.
+[Debug] [2024-10-19 21:44:56] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:44:56] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:44:56] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:44:57] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:44:57] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:57] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:57] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:57] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:44:57] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:44:57] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:44:57] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:44:57] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:44:57] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:44:57] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:57] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:44:57] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:44:57] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:44:57] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:57] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:44:57] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:44:57] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:44:57] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:44:57] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:44:57] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:44:57] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:44:57] Storage qualification is disable
+[Debug] [2024-10-19 21:44:57] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:44:57] samples buffer is full.
+[Debug] [2024-10-19 21:45:03] connection error happens : 1
+[Debug] [2024-10-19 21:45:03] connection state changes : 6 , socket description 6cc
+[Warn] [2024-10-19 21:45:03] socket state is ListeningStateconnection error happens : 1
+[Debug] [2024-10-19 21:45:03] socket state is ListeningStateconnection error happens : 1
+[Debug] [2024-10-19 21:45:03] connection state changes : 0 , socket description 6cc
+[Warn] [2024-10-19 21:45:03] socket state is UnconnectedState
+[Debug] [2024-10-19 21:45:03] connection error happens : 1connection state changes : 6 , socket description 6d8
+[Debug] [2024-10-19 21:45:03] connection error happens : 1connection state changes : 6 , socket description 6d8
+[Warn] [2024-10-19 21:45:03] socket state is ListeningState
+[Debug] [2024-10-19 21:45:03] socket state is ListeningStateconnection state changes : 6 , socket description 708
+[Debug] [2024-10-19 21:45:03] socket state is ListeningState
+[Warn] [2024-10-19 21:45:03] socket state is ListeningState
+[Debug] [2024-10-19 21:45:03] connection state changes : 0 , socket description 708
+[Warn] [2024-10-19 21:45:03] socket state is UnconnectedState
+[Warn] [2024-10-19 21:45:03] socket state is UnconnectedState
+[Debug] [2024-10-19 21:45:03] socket descriptor 6ccis about to delete
+[Debug] [2024-10-19 21:45:03] socket descriptor 6d8is about to delete
+[Debug] [2024-10-19 21:45:03] socket descriptor 708is about to delete
+[Info] [2024-10-19 21:48:51] /***************************Start jtagserver***************************/
+[Info] [2024-10-19 21:48:51] Path: D:/PanGo/PDS_2022.2-SP1-Lite/bin
+[Info] [2024-10-19 21:48:51] Version: 132640
+[Debug] [2024-10-19 21:48:52] Add a new user_thread, socket descriptor is 1280 user_thread id is 0000000000005C10
+[Debug] [2024-10-19 21:48:52] After adding, map size is : 1
+[Debug] [2024-10-19 21:48:52] Add a new user_thread, socket descriptor is 1100 user_thread id is 0000000000005C10
+[Debug] [2024-10-19 21:48:52] After adding, map size is : 2
+[Debug] [2024-10-19 21:48:52] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:48:52] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:48:52] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:48:52] _total_bytes_size : 166
+[Debug] [2024-10-19 21:48:52] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:48:52] _total_bytes_size : 96
+[Debug] [2024-10-19 21:48:52] cmd id :40010cmd name : get_cable_paras
+[Debug] [2024-10-19 21:48:54] cmd operation get_cable_paras releases locker
+[Debug] [2024-10-19 21:48:54] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:48:54] _total_bytes_size : 101
+[Debug] [2024-10-19 21:48:54] cmd id :20001cmd name : Open config cable
+[Debug] [2024-10-19 21:48:54] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:48:54] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:48:54] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:48:54] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:48:54] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:48:54] cmd operation Open config cable releases locker
+[Debug] [2024-10-19 21:48:58] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:48:58] _total_bytes_size : 20e
+[Debug] [2024-10-19 21:48:58] cmd id :4e22cmd name : Program
+[Debug] [2024-10-19 21:48:58] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:48:58] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:48:58] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:48:58] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:48:58] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:48:58] begin to read back config registerregAddr is 4
+[Debug] [2024-10-19 21:48:58] progress bar is 6
+[Debug] [2024-10-19 21:48:58] progress bar is 10
+[Debug] [2024-10-19 21:48:59] progress bar is 15
+[Debug] [2024-10-19 21:48:59] progress bar is 20
+[Debug] [2024-10-19 21:48:59] progress bar is 25
+[Debug] [2024-10-19 21:48:59] progress bar is 30
+[Debug] [2024-10-19 21:48:59] progress bar is 35
+[Debug] [2024-10-19 21:48:59] progress bar is 40
+[Debug] [2024-10-19 21:48:59] progress bar is 45
+[Debug] [2024-10-19 21:48:59] progress bar is 50
+[Debug] [2024-10-19 21:48:59] progress bar is 55
+[Debug] [2024-10-19 21:48:59] progress bar is 60
+[Debug] [2024-10-19 21:48:59] progress bar is 65
+[Debug] [2024-10-19 21:48:59] progress bar is 70
+[Debug] [2024-10-19 21:49:00] progress bar is 75
+[Debug] [2024-10-19 21:49:00] progress bar is 80
+[Debug] [2024-10-19 21:49:00] progress bar is 85
+[Debug] [2024-10-19 21:49:00] progress bar is 90
+[Debug] [2024-10-19 21:49:00] progress bar is 95
+[Debug] [2024-10-19 21:49:00] progress bar is 100
+[Debug] [2024-10-19 21:49:00] the value in the status register is :2096288
+[Debug] [2024-10-19 21:49:00] cmd operation Program releases locker
+[Debug] [2024-10-19 21:49:17] Add a new user_thread, socket descriptor is 1468 user_thread id is 0000000000005C10
+[Debug] [2024-10-19 21:49:17] After adding, map size is : 3
+[Debug] [2024-10-19 21:49:17] Add a new user_thread, socket descriptor is 1476 user_thread id is 0000000000005C10
+[Debug] [2024-10-19 21:49:17] After adding, map size is : 4
+[Debug] [2024-10-19 21:49:17] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:49:17] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:49:17] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:49:17] _total_bytes_size : 166
+[Debug] [2024-10-19 21:49:17] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:49:17] _total_bytes_size : 96
+[Debug] [2024-10-19 21:49:17] cmd id :40010cmd name : get_cable_paras
+[Debug] [2024-10-19 21:49:19] cmd operation get_cable_paras releases locker
+[Debug] [2024-10-19 21:49:19] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:49:19] _total_bytes_size : 90
+[Debug] [2024-10-19 21:49:19] cmd id :10001cmd name : open_cable
+[Debug] [2024-10-19 21:49:19] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:49:19] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:19] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:19] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:19] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:49:19] Debug core 0 version id is 0x800f8018
+[Warn] [2024-10-19 21:49:19] Version id of degug core 0 is invalid : 0x800f8018
+[Warn] [2024-10-19 21:49:19] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:49:19] Version id of degug core 0 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 1 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 2 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 3 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 4 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 5 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 6 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 7 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 8 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 9 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 10 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 11 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 12 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 13 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 14 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:49:19] Version id of degug core 15 is invalid : 0xffffffff
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:49:19] Version id of degug core 0 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:49:19] Version id of degug core 0 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:49:19] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:49:19] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:49:19] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:49:19] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:49:19] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:49:19] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:49:19] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:49:19] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:49:19] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:49:19] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:19] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:49:19] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:19] cmd operation open_cable releases locker
+[Debug] [2024-10-19 21:49:25] Add a new user_thread, socket descriptor is 49c user_thread id is 0000000000005C10
+[Debug] [2024-10-19 21:49:25] After adding, map size is : 5
+[Debug] [2024-10-19 21:49:25] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:49:25] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:49:25] _total_bytes_size : 7ee
+[Debug] [2024-10-19 21:49:25] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:49:25] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:49:25] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:25] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:25] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:25] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:25] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:49:25] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:49:25] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:49:25] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:49:25] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:49:25] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:25] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:49:25] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:49:25] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:49:25] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:25] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:49:25] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:25] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:49:25] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:49:25] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:49:25] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:49:25] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:49:25] Storage qualification is disable
+[Debug] [2024-10-19 21:49:25] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:49:25] samples buffer is full.
+[Debug] [2024-10-19 21:49:27] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:49:27] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:49:27] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:49:27] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:49:27] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:27] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:27] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:27] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:27] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:49:27] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:49:27] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:49:27] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:49:28] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:49:28] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:49:28] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:28] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:49:28] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:49:28] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:49:28] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:28] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:49:28] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:28] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:49:28] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:49:28] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:49:28] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:49:28] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:49:28] Storage qualification is disable
+[Debug] [2024-10-19 21:49:28] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:49:28] samples buffer is full.
+[Debug] [2024-10-19 21:49:32] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:49:32] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:49:32] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:49:32] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:49:32] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:32] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:32] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:32] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:32] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:49:32] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:49:32] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:49:32] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:49:32] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:49:32] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:32] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:49:32] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:49:32] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:49:32] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:32] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:49:32] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:32] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:49:32] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:49:32] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:49:32] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:49:32] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:49:32] Storage qualification is disable
+[Debug] [2024-10-19 21:49:32] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:49:32] samples buffer is full.
+[Debug] [2024-10-19 21:49:34] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:49:34] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:49:34] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:49:34] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:49:34] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:34] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:34] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:34] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:34] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:49:34] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:49:34] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:49:34] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:49:34] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:49:34] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:34] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:49:35] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:49:35] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:49:35] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:35] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:49:35] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:35] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:49:35] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:49:35] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:49:35] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:49:35] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:49:35] Storage qualification is disable
+[Debug] [2024-10-19 21:49:35] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:49:35] samples buffer is full.
+[Debug] [2024-10-19 21:49:37] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:49:37] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:49:37] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:49:37] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:49:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:37] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:49:37] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:49:37] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:49:37] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:49:37] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:49:37] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:37] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:49:37] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:49:37] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:49:37] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:37] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:49:37] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:37] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:49:37] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:49:37] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:49:37] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:49:37] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:49:37] Storage qualification is disable
+[Debug] [2024-10-19 21:49:37] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:49:37] samples buffer is full.
+[Debug] [2024-10-19 21:49:39] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:49:39] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:49:39] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:49:39] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:49:39] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:39] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:39] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:39] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:49:39] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:49:39] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:49:39] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:49:39] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:49:39] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:49:39] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:39] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:49:39] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:49:39] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:49:39] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:39] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:49:39] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:49:39] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:49:39] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:49:39] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:49:39] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:49:39] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:49:39] Storage qualification is disable
+[Debug] [2024-10-19 21:49:39] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:49:39] samples buffer is full.
+[Debug] [2024-10-19 21:49:41] connection error happens : 1
+[Debug] [2024-10-19 21:49:41] connection state changes : 6 , socket description 5bcconnection error happens : 1
+[Debug] [2024-10-19 21:49:41] connection state changes : 6 , socket description 5bcconnection error happens : 1
+[Warn] [2024-10-19 21:49:41] socket state is ListeningState
+[Debug] [2024-10-19 21:49:41] connection state changes : 0 , socket description 5bc
+[Warn] [2024-10-19 21:49:41] socket state is UnconnectedState
+[Debug] [2024-10-19 21:49:41] connection state changes : 6 , socket description 49cconnection error happens : 1
+[Debug] [2024-10-19 21:49:41] connection state changes : 6 , socket description 49cconnection error happens : 1
+[Warn] [2024-10-19 21:49:41] socket state is ListeningState
+[Debug] [2024-10-19 21:49:41] connection state changes : 0 , socket description 49c
+[Warn] [2024-10-19 21:49:41] socket state is UnconnectedState
+[Debug] [2024-10-19 21:49:41] connection state changes : 6 , socket description 5c4
+[Warn] [2024-10-19 21:49:41] socket state is ListeningState
+[Debug] [2024-10-19 21:49:41] connection state changes : 0 , socket description 5c4
+[Warn] [2024-10-19 21:49:41] socket state is UnconnectedState
+[Debug] [2024-10-19 21:49:41] socket descriptor 5bcis about to delete
+[Debug] [2024-10-19 21:49:41] socket descriptor 49cis about to delete
+[Debug] [2024-10-19 21:49:41] socket descriptor 5c4is about to delete
+[Info] [2024-10-19 21:54:05] /***************************Start jtagserver***************************/
+[Info] [2024-10-19 21:54:05] Path: D:/PanGo/PDS_2022.2-SP1-Lite/bin
+[Info] [2024-10-19 21:54:05] Version: 132640
+[Debug] [2024-10-19 21:54:06] Add a new user_thread, socket descriptor is 1208 user_thread id is 000000000000353C
+[Debug] [2024-10-19 21:54:06] After adding, map size is : 1
+[Debug] [2024-10-19 21:54:06] Add a new user_thread, socket descriptor is 1192 user_thread id is 000000000000353C
+[Debug] [2024-10-19 21:54:06] After adding, map size is : 2
+[Debug] [2024-10-19 21:54:06] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:54:06] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:54:06] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:54:06] _total_bytes_size : 166
+[Debug] [2024-10-19 21:54:06] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:54:06] _total_bytes_size : 96
+[Debug] [2024-10-19 21:54:06] cmd id :40010cmd name : get_cable_paras
+[Debug] [2024-10-19 21:54:08] cmd operation get_cable_paras releases locker
+[Debug] [2024-10-19 21:54:08] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:54:08] _total_bytes_size : 101
+[Debug] [2024-10-19 21:54:08] cmd id :20001cmd name : Open config cable
+[Debug] [2024-10-19 21:54:08] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:54:08] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:08] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:08] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:08] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:08] cmd operation Open config cable releases locker
+[Debug] [2024-10-19 21:54:13] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:54:13] _total_bytes_size : 20e
+[Debug] [2024-10-19 21:54:13] cmd id :4e22cmd name : Program
+[Debug] [2024-10-19 21:54:13] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:54:13] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:13] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:13] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:13] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:13] begin to read back config registerregAddr is 4
+[Debug] [2024-10-19 21:54:13] progress bar is 6
+[Debug] [2024-10-19 21:54:13] progress bar is 10
+[Debug] [2024-10-19 21:54:13] progress bar is 15
+[Debug] [2024-10-19 21:54:13] progress bar is 20
+[Debug] [2024-10-19 21:54:13] progress bar is 25
+[Debug] [2024-10-19 21:54:13] progress bar is 30
+[Debug] [2024-10-19 21:54:13] progress bar is 35
+[Debug] [2024-10-19 21:54:13] progress bar is 40
+[Debug] [2024-10-19 21:54:14] progress bar is 45
+[Debug] [2024-10-19 21:54:14] progress bar is 50
+[Debug] [2024-10-19 21:54:14] progress bar is 55
+[Debug] [2024-10-19 21:54:14] progress bar is 60
+[Debug] [2024-10-19 21:54:14] progress bar is 65
+[Debug] [2024-10-19 21:54:14] progress bar is 70
+[Debug] [2024-10-19 21:54:14] progress bar is 75
+[Debug] [2024-10-19 21:54:14] progress bar is 80
+[Debug] [2024-10-19 21:54:14] progress bar is 85
+[Debug] [2024-10-19 21:54:14] progress bar is 90
+[Debug] [2024-10-19 21:54:14] progress bar is 95
+[Debug] [2024-10-19 21:54:15] progress bar is 100
+[Debug] [2024-10-19 21:54:15] the value in the status register is :2096288
+[Debug] [2024-10-19 21:54:15] cmd operation Program releases locker
+[Debug] [2024-10-19 21:54:31] Add a new user_thread, socket descriptor is 1188 user_thread id is 000000000000353C
+[Debug] [2024-10-19 21:54:31] After adding, map size is : 3
+[Debug] [2024-10-19 21:54:31] Add a new user_thread, socket descriptor is 1536 user_thread id is 000000000000353C
+[Debug] [2024-10-19 21:54:31] After adding, map size is : 4
+[Debug] [2024-10-19 21:54:31] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:54:31] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:54:31] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:54:31] _total_bytes_size : 166
+[Debug] [2024-10-19 21:54:31] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:54:31] _total_bytes_size : 96
+[Debug] [2024-10-19 21:54:31] cmd id :40010cmd name : get_cable_paras
+[Debug] [2024-10-19 21:54:33] cmd operation get_cable_paras releases locker
+[Debug] [2024-10-19 21:54:33] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:54:33] _total_bytes_size : 90
+[Debug] [2024-10-19 21:54:33] cmd id :10001cmd name : open_cable
+[Debug] [2024-10-19 21:54:33] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:54:33] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:33] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:33] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:33] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:54:33] Debug core 0 version id is 0x800f8018
+[Warn] [2024-10-19 21:54:33] Version id of degug core 0 is invalid : 0x800f8018
+[Warn] [2024-10-19 21:54:33] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:54:33] Version id of degug core 0 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 1 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 2 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 3 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 4 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 5 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 6 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 7 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 8 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 9 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 10 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 11 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 12 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 13 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 14 is invalid : 0xffffffff
+[Warn] [2024-10-19 21:54:33] Version id of degug core 15 is invalid : 0xffffffff
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:54:33] Version id of degug core 0 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:54:33] Version id of degug core 0 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:54:33] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:54:33] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:54:33] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:54:33] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:54:33] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:54:33] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:54:33] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:54:33] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:54:33] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:54:33] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:33] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:54:33] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:34] cmd operation open_cable releases locker
+[Debug] [2024-10-19 21:54:37] Add a new user_thread, socket descriptor is 668 user_thread id is 000000000000353C
+[Debug] [2024-10-19 21:54:37] After adding, map size is : 5
+[Debug] [2024-10-19 21:54:37] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 21:54:37] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:54:37] _total_bytes_size : 7ee
+[Debug] [2024-10-19 21:54:37] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:54:37] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:54:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:38] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:54:38] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:54:38] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:54:38] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:54:38] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:54:38] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:38] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:54:38] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:54:38] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:54:38] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:38] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:54:38] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:38] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:54:38] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:54:38] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:54:38] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:54:38] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:54:38] Storage qualification is disable
+[Debug] [2024-10-19 21:54:38] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:54:38] samples buffer is full.
+[Debug] [2024-10-19 21:54:41] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:54:41] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:54:41] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:54:41] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:54:41] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:41] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:41] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:41] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:41] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:54:41] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:54:41] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:54:41] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:54:41] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:54:41] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:41] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:54:41] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:54:41] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:54:41] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:41] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:54:41] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:41] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:54:41] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:54:41] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:54:41] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:54:41] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:54:41] Storage qualification is disable
+[Debug] [2024-10-19 21:54:41] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:54:41] samples buffer is full.
+[Debug] [2024-10-19 21:54:43] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 21:54:43] _total_bytes_size : 207f2
+[Debug] [2024-10-19 21:54:43] cmd id :2713cmd name : run
+[Debug] [2024-10-19 21:54:43] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 21:54:43] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:43] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:43] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:43] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 21:54:43] use jtag hub: USERDR1
+[Debug] [2024-10-19 21:54:43] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 21:54:43] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 21:54:43] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 21:54:44] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 21:54:44] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 21:54:44] use jtag hub: USERDR1
+[Warn] [2024-10-19 21:54:44] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:44] use jtag hub: USERDR2
+[Warn] [2024-10-19 21:54:44] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 21:54:44] use jtag hub: USERDR3
+[Warn] [2024-10-19 21:54:44] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:44] use jtag hub: USERDR4
+[Warn] [2024-10-19 21:54:44] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 21:54:44] it is completed to reset the debugger core.
+[Debug] [2024-10-19 21:54:44] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 21:54:44] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 21:54:44] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 21:54:44] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 21:54:44] Storage qualification is disable
+[Debug] [2024-10-19 21:54:44] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 21:54:44] samples buffer is full.
+[Debug] [2024-10-19 21:54:46] connection error happens : 1
+[Debug] [2024-10-19 21:54:46] connection state changes : 6 , socket description 668
+[Warn] [2024-10-19 21:54:46] socket state is ListeningState
+[Debug] [2024-10-19 21:54:46] connection state changes : 0 , socket description 668
+[Warn] [2024-10-19 21:54:46] socket state is UnconnectedState
+[Debug] [2024-10-19 21:54:46] connection error happens : 1
+[Debug] [2024-10-19 21:54:46] connection state changes : 6 , socket description 4a4
+[Warn] [2024-10-19 21:54:46] socket state is ListeningState
+[Debug] [2024-10-19 21:54:46] connection state changes : 0 , socket description 4a4
+[Warn] [2024-10-19 21:54:46] socket state is UnconnectedState
+[Debug] [2024-10-19 21:54:46] connection error happens : 1
+[Debug] [2024-10-19 21:54:46] connection state changes : 6 , socket description 600
+[Warn] [2024-10-19 21:54:46] socket state is ListeningState
+[Debug] [2024-10-19 21:54:46] connection state changes : 0 , socket description 600
+[Warn] [2024-10-19 21:54:46] socket state is UnconnectedState
+[Debug] [2024-10-19 21:54:46] socket descriptor 668is about to delete
+[Debug] [2024-10-19 21:54:46] socket descriptor 4a4is about to delete
+[Debug] [2024-10-19 21:54:46] socket descriptor 600is about to delete
+[Info] [2024-10-19 22:01:09] /***************************Start jtagserver***************************/
+[Info] [2024-10-19 22:01:09] Path: D:/PanGo/PDS_2022.2-SP1-Lite/bin
+[Info] [2024-10-19 22:01:09] Version: 132640
+[Debug] [2024-10-19 22:01:10] Add a new user_thread, socket descriptor is 1236 user_thread id is 0000000000006148
+[Debug] [2024-10-19 22:01:10] After adding, map size is : 1
+[Debug] [2024-10-19 22:01:10] Add a new user_thread, socket descriptor is 1164 user_thread id is 0000000000006148
+[Debug] [2024-10-19 22:01:10] After adding, map size is : 2
+[Debug] [2024-10-19 22:01:10] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 22:01:10] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 22:01:10] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:01:10] _total_bytes_size : 166
+[Debug] [2024-10-19 22:01:10] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:01:10] _total_bytes_size : 96
+[Debug] [2024-10-19 22:01:10] cmd id :40010cmd name : get_cable_paras
+[Debug] [2024-10-19 22:01:12] cmd operation get_cable_paras releases locker
+[Debug] [2024-10-19 22:01:12] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:01:12] _total_bytes_size : 114
+[Debug] [2024-10-19 22:01:12] cmd id :20100cmd name : Scan SPI Device On Board
+[Debug] [2024-10-19 22:01:12] begin to read flash id
+[Debug] [2024-10-19 22:01:12] end to read flash id, id code is 0x0
+[Error] [2024-10-19 22:01:12] E:CM Error: Try to create unsupported cable. In function cdt_cable_manager::cmWorkSpace::CreateCable at line 1530 in file D:\wf\2022.2-nolic\output_files\lite\FAB_Develop\branches\pds_2022.2-Lite\source\sw\cdt\cablemgr\CableBase.cpp compiled at Aug 15 2023.
+[Debug] [2024-10-19 22:01:13] begin to read flash id
+[Debug] [2024-10-19 22:01:13] end to read flash id, id code is 0x0
+[Error] [2024-10-19 22:01:13] E:CM Error: Try to create unsupported cable. In function cdt_cable_manager::cmWorkSpace::CreateCable at line 1530 in file D:\wf\2022.2-nolic\output_files\lite\FAB_Develop\branches\pds_2022.2-Lite\source\sw\cdt\cablemgr\CableBase.cpp compiled at Aug 15 2023.
+[Debug] [2024-10-19 22:01:13] begin to read flash id
+[Debug] [2024-10-19 22:01:13] end to read flash id, id code is 0x0
+[Error] [2024-10-19 22:01:13] E:CM Error: Try to create unsupported cable. In function cdt_cable_manager::cmWorkSpace::CreateCable at line 1530 in file D:\wf\2022.2-nolic\output_files\lite\FAB_Develop\branches\pds_2022.2-Lite\source\sw\cdt\cablemgr\CableBase.cpp compiled at Aug 15 2023.
+[Debug] [2024-10-19 22:01:13] begin to read flash id
+[Debug] [2024-10-19 22:01:13] end to read flash id, id code is 0x0
+[Error] [2024-10-19 22:01:14] E:CM Error: Try to create unsupported cable. In function cdt_cable_manager::cmWorkSpace::CreateCable at line 1530 in file D:\wf\2022.2-nolic\output_files\lite\FAB_Develop\branches\pds_2022.2-Lite\source\sw\cdt\cablemgr\CableBase.cpp compiled at Aug 15 2023.
+[Debug] [2024-10-19 22:01:14] begin to read flash id
+[Debug] [2024-10-19 22:01:14] end to read flash id, id code is 0x0
+[Error] [2024-10-19 22:01:14] E:CM Error: Try to create unsupported cable. In function cdt_cable_manager::cmWorkSpace::CreateCable at line 1530 in file D:\wf\2022.2-nolic\output_files\lite\FAB_Develop\branches\pds_2022.2-Lite\source\sw\cdt\cablemgr\CableBase.cpp compiled at Aug 15 2023.
+[Debug] [2024-10-19 22:01:14] begin to read flash id
+[Debug] [2024-10-19 22:01:14] end to read flash id, id code is 0x0
+[Error] [2024-10-19 22:01:14] E:CM Error: Try to create unsupported cable. In function cdt_cable_manager::cmWorkSpace::CreateCable at line 1530 in file D:\wf\2022.2-nolic\output_files\lite\FAB_Develop\branches\pds_2022.2-Lite\source\sw\cdt\cablemgr\CableBase.cpp compiled at Aug 15 2023.
+[Debug] [2024-10-19 22:01:14] begin to read flash id
+[Debug] [2024-10-19 22:01:14] end to read flash id, id code is 0x0
+[Error] [2024-10-19 22:01:15] E:CM Error: Try to create unsupported cable. In function cdt_cable_manager::cmWorkSpace::CreateCable at line 1530 in file D:\wf\2022.2-nolic\output_files\lite\FAB_Develop\branches\pds_2022.2-Lite\source\sw\cdt\cablemgr\CableBase.cpp compiled at Aug 15 2023.
+[Debug] [2024-10-19 22:01:15] begin to read flash id
+[Debug] [2024-10-19 22:01:15] end to read flash id, id code is 0x0
+[Error] [2024-10-19 22:01:15] E:CM Error: Try to create unsupported cable. In function cdt_cable_manager::cmWorkSpace::CreateCable at line 1530 in file D:\wf\2022.2-nolic\output_files\lite\FAB_Develop\branches\pds_2022.2-Lite\source\sw\cdt\cablemgr\CableBase.cpp compiled at Aug 15 2023.
+[Debug] [2024-10-19 22:01:15] begin to read flash id
+[Debug] [2024-10-19 22:01:15] end to read flash id, id code is 0x0
+[Error] [2024-10-19 22:01:15] E:CM Error: Try to create unsupported cable. In function cdt_cable_manager::cmWorkSpace::CreateCable at line 1530 in file D:\wf\2022.2-nolic\output_files\lite\FAB_Develop\branches\pds_2022.2-Lite\source\sw\cdt\cablemgr\CableBase.cpp compiled at Aug 15 2023.
+[Debug] [2024-10-19 22:01:15] begin to read flash id
+[Debug] [2024-10-19 22:01:15] end to read flash id, id code is 0x0
+[Debug] [2024-10-19 22:01:16] cmd operation Scan SPI Device On Board releases locker
+[Info] [2024-10-19 22:01:57] /***************************Start jtagserver***************************/
+[Info] [2024-10-19 22:01:57] Path: D:/PanGo/PDS_2022.2-SP1-Lite/bin
+[Info] [2024-10-19 22:01:57] Version: 132640
+[Debug] [2024-10-19 22:01:59] Add a new user_thread, socket descriptor is 1228 user_thread id is 0000000000001C24
+[Debug] [2024-10-19 22:01:59] After adding, map size is : 1
+[Debug] [2024-10-19 22:01:59] Add a new user_thread, socket descriptor is 1080 user_thread id is 0000000000001C24
+[Debug] [2024-10-19 22:01:59] After adding, map size is : 2
+[Debug] [2024-10-19 22:01:59] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 22:01:59] IP address of connecting client is : ::ffff:127.0.0.1IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 22:01:59] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:01:59] _total_bytes_size : 166
+[Debug] [2024-10-19 22:01:59] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:01:59] _total_bytes_size : 96
+[Debug] [2024-10-19 22:01:59] cmd id :40010cmd name : get_cable_paras
+[Debug] [2024-10-19 22:02:00] cmd operation get_cable_paras releases locker
+[Debug] [2024-10-19 22:02:00] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:02:00] _total_bytes_size : 101
+[Debug] [2024-10-19 22:02:00] cmd id :20001cmd name : Open config cable
+[Debug] [2024-10-19 22:02:01] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 22:02:01] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:01] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:01] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:01] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:01] cmd operation Open config cable releases locker
+[Debug] [2024-10-19 22:02:04] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:02:04] _total_bytes_size : 20e
+[Debug] [2024-10-19 22:02:04] cmd id :4e22cmd name : Program
+[Debug] [2024-10-19 22:02:04] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 22:02:04] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:04] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:04] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:04] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:04] begin to read back config registerregAddr is 4
+[Debug] [2024-10-19 22:02:04] progress bar is 6
+[Debug] [2024-10-19 22:02:04] progress bar is 10
+[Debug] [2024-10-19 22:02:04] progress bar is 15
+[Debug] [2024-10-19 22:02:04] progress bar is 20
+[Debug] [2024-10-19 22:02:04] progress bar is 25
+[Debug] [2024-10-19 22:02:05] progress bar is 30
+[Debug] [2024-10-19 22:02:05] progress bar is 35
+[Debug] [2024-10-19 22:02:05] progress bar is 40
+[Debug] [2024-10-19 22:02:05] progress bar is 45
+[Debug] [2024-10-19 22:02:05] progress bar is 50
+[Debug] [2024-10-19 22:02:05] progress bar is 55
+[Debug] [2024-10-19 22:02:05] progress bar is 60
+[Debug] [2024-10-19 22:02:05] progress bar is 65
+[Debug] [2024-10-19 22:02:05] progress bar is 70
+[Debug] [2024-10-19 22:02:05] progress bar is 75
+[Debug] [2024-10-19 22:02:05] progress bar is 80
+[Debug] [2024-10-19 22:02:06] progress bar is 85
+[Debug] [2024-10-19 22:02:06] progress bar is 90
+[Debug] [2024-10-19 22:02:06] progress bar is 95
+[Debug] [2024-10-19 22:02:06] progress bar is 100
+[Debug] [2024-10-19 22:02:06] the value in the status register is :2096288
+[Debug] [2024-10-19 22:02:06] cmd operation Program releases locker
+[Debug] [2024-10-19 22:02:14] Add a new user_thread, socket descriptor is 1392 user_thread id is 0000000000001C24
+[Debug] [2024-10-19 22:02:14] After adding, map size is : 3
+[Debug] [2024-10-19 22:02:14] Add a new user_thread, socket descriptor is 1432 user_thread id is 0000000000001C24
+[Debug] [2024-10-19 22:02:14] After adding, map size is : 4
+[Debug] [2024-10-19 22:02:14] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 22:02:14] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 22:02:14] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:02:14] _total_bytes_size : 166
+[Debug] [2024-10-19 22:02:14] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:02:14] _total_bytes_size : 96
+[Debug] [2024-10-19 22:02:14] cmd id :40010cmd name : get_cable_paras
+[Debug] [2024-10-19 22:02:16] cmd operation get_cable_paras releases locker
+[Debug] [2024-10-19 22:02:16] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:02:16] _total_bytes_size : 90
+[Debug] [2024-10-19 22:02:16] cmd id :10001cmd name : open_cable
+[Debug] [2024-10-19 22:02:16] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 22:02:16] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:16] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:16] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:16] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR1
+[Debug] [2024-10-19 22:02:16] Debug core 0 version id is 0x800f8018
+[Warn] [2024-10-19 22:02:16] Version id of degug core 0 is invalid : 0x800f8018
+[Warn] [2024-10-19 22:02:16] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR2
+[Warn] [2024-10-19 22:02:16] Version id of degug core 0 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 1 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 2 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 3 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 4 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 5 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 6 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 7 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 8 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 9 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 10 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 11 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 12 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 13 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 14 is invalid : 0xffffffff
+[Warn] [2024-10-19 22:02:16] Version id of degug core 15 is invalid : 0xffffffff
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR3
+[Warn] [2024-10-19 22:02:16] Version id of degug core 0 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR4
+[Warn] [2024-10-19 22:02:16] Version id of degug core 0 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR1
+[Debug] [2024-10-19 22:02:16] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 22:02:16] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 22:02:16] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR1
+[Warn] [2024-10-19 22:02:16] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR2
+[Warn] [2024-10-19 22:02:16] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR3
+[Warn] [2024-10-19 22:02:16] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR4
+[Warn] [2024-10-19 22:02:16] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR1
+[Warn] [2024-10-19 22:02:16] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR2
+[Warn] [2024-10-19 22:02:16] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR3
+[Warn] [2024-10-19 22:02:16] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:16] use jtag hub: USERDR4
+[Warn] [2024-10-19 22:02:16] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:17] cmd operation open_cable releases locker
+[Debug] [2024-10-19 22:02:20] Add a new user_thread, socket descriptor is 560 user_thread id is 0000000000001C24
+[Debug] [2024-10-19 22:02:20] After adding, map size is : 5
+[Debug] [2024-10-19 22:02:20] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 22:02:20] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:02:20] _total_bytes_size : 7ee
+[Debug] [2024-10-19 22:02:20] cmd id :2713cmd name : run
+[Debug] [2024-10-19 22:02:20] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 22:02:20] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:20] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:20] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:20] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:20] use jtag hub: USERDR1
+[Debug] [2024-10-19 22:02:20] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 22:02:20] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 22:02:20] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 22:02:20] use jtag hub: USERDR1
+[Warn] [2024-10-19 22:02:20] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:20] use jtag hub: USERDR2
+[Warn] [2024-10-19 22:02:20] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 22:02:20] use jtag hub: USERDR3
+[Warn] [2024-10-19 22:02:20] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:20] use jtag hub: USERDR4
+[Warn] [2024-10-19 22:02:20] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:20] it is completed to reset the debugger core.
+[Debug] [2024-10-19 22:02:20] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 22:02:20] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 22:02:20] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 22:02:20] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 22:02:20] Storage qualification is disable
+[Debug] [2024-10-19 22:02:20] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 22:02:20] samples buffer is full.
+[Debug] [2024-10-19 22:02:22] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:02:22] _total_bytes_size : 207f2
+[Debug] [2024-10-19 22:02:22] cmd id :2713cmd name : run
+[Debug] [2024-10-19 22:02:22] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 22:02:22] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:22] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:22] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:22] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:22] use jtag hub: USERDR1
+[Debug] [2024-10-19 22:02:22] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 22:02:22] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 22:02:22] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 22:02:22] use jtag hub: USERDR1
+[Warn] [2024-10-19 22:02:22] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:22] use jtag hub: USERDR2
+[Warn] [2024-10-19 22:02:22] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 22:02:22] use jtag hub: USERDR3
+[Warn] [2024-10-19 22:02:22] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:22] use jtag hub: USERDR4
+[Warn] [2024-10-19 22:02:22] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:22] it is completed to reset the debugger core.
+[Debug] [2024-10-19 22:02:22] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 22:02:22] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 22:02:22] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 22:02:22] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 22:02:22] Storage qualification is disable
+[Debug] [2024-10-19 22:02:22] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 22:02:22] samples buffer is full.
+[Debug] [2024-10-19 22:02:23] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:02:23] _total_bytes_size : 207f2
+[Debug] [2024-10-19 22:02:23] cmd id :2713cmd name : run
+[Debug] [2024-10-19 22:02:24] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 22:02:24] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:24] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:24] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:24] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:02:24] use jtag hub: USERDR1
+[Debug] [2024-10-19 22:02:24] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 22:02:24] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 22:02:24] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 22:02:24] use jtag hub: USERDR1
+[Warn] [2024-10-19 22:02:24] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:24] use jtag hub: USERDR2
+[Warn] [2024-10-19 22:02:24] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 22:02:24] use jtag hub: USERDR3
+[Warn] [2024-10-19 22:02:24] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:24] use jtag hub: USERDR4
+[Warn] [2024-10-19 22:02:24] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:02:24] it is completed to reset the debugger core.
+[Debug] [2024-10-19 22:02:24] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 22:02:24] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 22:02:24] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 22:02:24] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 22:02:24] Storage qualification is disable
+[Debug] [2024-10-19 22:02:24] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 22:02:24] samples buffer is full.
+[Debug] [2024-10-19 22:02:26] connection error happens : 1
+[Debug] [2024-10-19 22:02:26] connection error happens : 1
+[Debug] [2024-10-19 22:02:26] connection state changes : 6 , socket description 570
+[Warn] [2024-10-19 22:02:26] socket state is ListeningState
+[Debug] [2024-10-19 22:02:26] connection state changes : 0 , socket description 570
+[Warn] [2024-10-19 22:02:26] socket state is UnconnectedState
+[Debug] [2024-10-19 22:02:26] connection state changes : 6 , socket description 598
+[Warn] [2024-10-19 22:02:26] socket state is ListeningState
+[Debug] [2024-10-19 22:02:26] connection state changes : 0 , socket description 598
+[Warn] [2024-10-19 22:02:26] socket state is UnconnectedState
+[Debug] [2024-10-19 22:02:26] connection error happens : 1
+[Debug] [2024-10-19 22:02:26] connection state changes : 6 , socket description 560
+[Warn] [2024-10-19 22:02:26] socket state is ListeningState
+[Debug] [2024-10-19 22:02:26] connection state changes : 0 , socket description 560
+[Warn] [2024-10-19 22:02:26] socket state is UnconnectedState
+[Debug] [2024-10-19 22:02:26] socket descriptor 570is about to delete
+[Debug] [2024-10-19 22:02:26] socket descriptor 598is about to delete
+[Debug] [2024-10-19 22:02:26] socket descriptor 560is about to delete
+[Debug] [2024-10-19 22:05:20] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:05:20] _total_bytes_size : 20e
+[Debug] [2024-10-19 22:05:20] cmd id :4e22cmd name : Program
+[Debug] [2024-10-19 22:05:21] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 22:05:21] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:21] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:21] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:21] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:21] begin to read back config registerregAddr is 4
+[Debug] [2024-10-19 22:05:21] progress bar is 6
+[Debug] [2024-10-19 22:05:21] progress bar is 10
+[Debug] [2024-10-19 22:05:21] progress bar is 15
+[Debug] [2024-10-19 22:05:21] progress bar is 20
+[Debug] [2024-10-19 22:05:21] progress bar is 25
+[Debug] [2024-10-19 22:05:21] progress bar is 30
+[Debug] [2024-10-19 22:05:21] progress bar is 35
+[Debug] [2024-10-19 22:05:21] progress bar is 40
+[Debug] [2024-10-19 22:05:21] progress bar is 45
+[Debug] [2024-10-19 22:05:22] progress bar is 50
+[Debug] [2024-10-19 22:05:22] progress bar is 55
+[Debug] [2024-10-19 22:05:22] progress bar is 60
+[Debug] [2024-10-19 22:05:22] progress bar is 65
+[Debug] [2024-10-19 22:05:22] progress bar is 70
+[Debug] [2024-10-19 22:05:22] progress bar is 75
+[Debug] [2024-10-19 22:05:22] progress bar is 80
+[Debug] [2024-10-19 22:05:22] progress bar is 85
+[Debug] [2024-10-19 22:05:22] progress bar is 90
+[Debug] [2024-10-19 22:05:22] progress bar is 95
+[Debug] [2024-10-19 22:05:22] progress bar is 100
+[Debug] [2024-10-19 22:05:22] the value in the status register is :2096288
+[Debug] [2024-10-19 22:05:23] cmd operation Program releases locker
+[Debug] [2024-10-19 22:05:28] Add a new user_thread, socket descriptor is 1676 user_thread id is 0000000000001C24
+[Debug] [2024-10-19 22:05:28] After adding, map size is : 3
+[Debug] [2024-10-19 22:05:28] Add a new user_thread, socket descriptor is 1664 user_thread id is 0000000000001C24
+[Debug] [2024-10-19 22:05:28] After adding, map size is : 4
+[Debug] [2024-10-19 22:05:28] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 22:05:28] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 22:05:28] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:05:28] _total_bytes_size : 166
+[Debug] [2024-10-19 22:05:28] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:05:28] _total_bytes_size : 96
+[Debug] [2024-10-19 22:05:28] cmd id :40010cmd name : get_cable_paras
+[Debug] [2024-10-19 22:05:30] cmd operation get_cable_paras releases locker
+[Debug] [2024-10-19 22:05:30] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:05:30] _total_bytes_size : 90
+[Debug] [2024-10-19 22:05:30] cmd id :10001cmd name : open_cable
+[Debug] [2024-10-19 22:05:30] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 22:05:30] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:30] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:30] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:30] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:30] use jtag hub: USERDR1
+[Debug] [2024-10-19 22:05:30] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 22:05:30] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 22:05:30] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 22:05:30] use jtag hub: USERDR1
+[Warn] [2024-10-19 22:05:30] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:30] use jtag hub: USERDR2
+[Warn] [2024-10-19 22:05:30] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 22:05:30] use jtag hub: USERDR3
+[Warn] [2024-10-19 22:05:30] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:30] use jtag hub: USERDR4
+[Warn] [2024-10-19 22:05:30] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:30] use jtag hub: USERDR1
+[Warn] [2024-10-19 22:05:30] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:30] use jtag hub: USERDR2
+[Warn] [2024-10-19 22:05:30] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 22:05:30] use jtag hub: USERDR3
+[Warn] [2024-10-19 22:05:30] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:30] use jtag hub: USERDR4
+[Warn] [2024-10-19 22:05:30] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:31] cmd operation open_cable releases locker
+[Debug] [2024-10-19 22:05:36] Add a new user_thread, socket descriptor is 594 user_thread id is 0000000000001C24
+[Debug] [2024-10-19 22:05:36] After adding, map size is : 5
+[Debug] [2024-10-19 22:05:36] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2024-10-19 22:05:36] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:05:36] _total_bytes_size : 7ee
+[Debug] [2024-10-19 22:05:36] cmd id :2713cmd name : run
+[Debug] [2024-10-19 22:05:37] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 22:05:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:37] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:37] use jtag hub: USERDR1
+[Debug] [2024-10-19 22:05:37] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 22:05:37] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 22:05:37] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 22:05:37] use jtag hub: USERDR1
+[Warn] [2024-10-19 22:05:37] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:37] use jtag hub: USERDR2
+[Warn] [2024-10-19 22:05:37] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 22:05:37] use jtag hub: USERDR3
+[Warn] [2024-10-19 22:05:37] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:37] use jtag hub: USERDR4
+[Warn] [2024-10-19 22:05:37] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:37] it is completed to reset the debugger core.
+[Debug] [2024-10-19 22:05:37] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 22:05:37] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 22:05:37] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 22:05:37] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 22:05:37] Storage qualification is disable
+[Debug] [2024-10-19 22:05:37] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 22:05:37] samples buffer is full.
+[Debug] [2024-10-19 22:05:40] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:05:40] _total_bytes_size : 207f2
+[Debug] [2024-10-19 22:05:40] cmd id :2713cmd name : run
+[Debug] [2024-10-19 22:05:40] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 22:05:40] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:40] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:40] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:40] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:40] use jtag hub: USERDR1
+[Debug] [2024-10-19 22:05:40] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 22:05:40] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 22:05:40] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 22:05:40] use jtag hub: USERDR1
+[Warn] [2024-10-19 22:05:40] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:40] use jtag hub: USERDR2
+[Warn] [2024-10-19 22:05:40] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 22:05:40] use jtag hub: USERDR3
+[Warn] [2024-10-19 22:05:40] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:40] use jtag hub: USERDR4
+[Warn] [2024-10-19 22:05:40] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:40] it is completed to reset the debugger core.
+[Debug] [2024-10-19 22:05:40] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 22:05:40] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 22:05:40] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 22:05:40] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 22:05:40] Storage qualification is disable
+[Debug] [2024-10-19 22:05:40] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 22:05:40] samples buffer is full.
+[Debug] [2024-10-19 22:05:42] Remove the header data from the client, index : 0
+[Debug] [2024-10-19 22:05:42] _total_bytes_size : 207f2
+[Debug] [2024-10-19 22:05:42] cmd id :2713cmd name : run
+[Debug] [2024-10-19 22:05:42] the idcode from the scanning is: 0x10521899
+[Debug] [2024-10-19 22:05:42] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:42] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:42] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:42] the idcode from the scanning is: 0x0
+[Debug] [2024-10-19 22:05:42] use jtag hub: USERDR1
+[Debug] [2024-10-19 22:05:42] Debug core 0 version id is 0x9001f003
+[Warn] [2024-10-19 22:05:42] Version id of degug core 1 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 2 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 3 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 4 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 5 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 6 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 7 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 8 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 9 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 10 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 11 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 12 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 13 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 14 is invalid : 0x0
+[Warn] [2024-10-19 22:05:42] Version id of degug core 15 is invalid : 0x0
+[Debug] [2024-10-19 22:05:42] use jtag hub: USERDR1
+[Warn] [2024-10-19 22:05:42] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:42] use jtag hub: USERDR2
+[Warn] [2024-10-19 22:05:42] Version id of eye scan is invalid : 0xffffffff
+[Debug] [2024-10-19 22:05:42] use jtag hub: USERDR3
+[Warn] [2024-10-19 22:05:42] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:42] use jtag hub: USERDR4
+[Warn] [2024-10-19 22:05:42] Version id of eye scan is invalid : 0x0
+[Debug] [2024-10-19 22:05:42] it is completed to reset the debugger core.
+[Debug] [2024-10-19 22:05:42] the value of trigger unit downloaded is : 0000000000000000000000000
+[Debug] [2024-10-19 22:05:42] the value of trigger condition downloaded is : 010
+[Debug] [2024-10-19 22:05:42] the ouput enable is : 0the value is: 0
+[Debug] [2024-10-19 22:05:42] the value of config storage style is : 000001000000000000, samples_num_in_window is :2000
+[Debug] [2024-10-19 22:05:42] Storage qualification is disable
+[Debug] [2024-10-19 22:05:42] the current data number in the memory is equal to the sample number : 2000
+[Info] [2024-10-19 22:05:42] samples buffer is full.
+[Debug] [2024-10-19 22:05:48] connection error happens : 1
+[Debug] [2024-10-19 22:05:48] connection state changes : 6 , socket description 68c
+[Warn] [2024-10-19 22:05:48] socket state is ListeningState
+[Debug] [2024-10-19 22:05:48] connection state changes : 0 , socket description 68c
+[Warn] [2024-10-19 22:05:48] socket state is UnconnectedState
+[Debug] [2024-10-19 22:05:48] connection error happens : 1
+[Debug] [2024-10-19 22:05:48] connection error happens : 1
+[Debug] [2024-10-19 22:05:48] connection state changes : 6 , socket description 680
+[Warn] [2024-10-19 22:05:48] socket state is ListeningState
+[Debug] [2024-10-19 22:05:48] connection state changes : 0 , socket description 680
+[Warn] [2024-10-19 22:05:48] socket state is UnconnectedState
+[Debug] [2024-10-19 22:05:48] connection state changes : 6 , socket description 594
+[Warn] [2024-10-19 22:05:48] socket state is ListeningState
+[Debug] [2024-10-19 22:05:48] connection state changes : 0 , socket description 594
+[Warn] [2024-10-19 22:05:48] socket state is UnconnectedState
+[Debug] [2024-10-19 22:05:48] socket descriptor 68cis about to delete
+[Debug] [2024-10-19 22:05:48] socket descriptor 680is about to delete
+[Debug] [2024-10-19 22:05:48] socket descriptor 594is about to delete
